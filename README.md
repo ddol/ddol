@@ -3,7 +3,7 @@
 [![YouTube Channel Views](https://img.shields.io/youtube/channel/views/UCZhc_AuWvY6TXytMBQ_FbAQ?label=YouTube)](https://youtube.com/@david-dolphin-sf) 　
 [![HackerNews User Karma](https://img.shields.io/hackernews/user-karma/ddol?label=u%2Fddol)](https://news.ycombinator.com/user?id=ddol) 　
 
-* 🏡 Irish engineer living in San Francisco, husband and father
+* 🇮🇪 Irish engineer living in San Francisco, husband and father
 * 🚸 Building [`velocity.report`](https://github.com/banshee-data/velocity.report), citizen radar to empower street safety advocacy
 * ☎️ Airbnb decade club: built telephony infrastructure, internal tools, reporting & canary analysis pipelines
 * 🚀 Co-founder of [PhoneSys](https://www.ycombinator.com/companies/phonesys), part of Y Combinator’s Summer 2011 batch
